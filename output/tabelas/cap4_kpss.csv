@@ -1,0 +1,13 @@
+"serie","variavel","tipo","KPSS","cv_5pct","rejeita_H0_5pct"
+"ML","log_preco","tau",0.360359758387291,0.146,TRUE
+"ML","log_preco","mu",0.956147728406388,0.463,TRUE
+"RNO","log_preco","tau",0.953649269905828,0.146,TRUE
+"RNO","log_preco","mu",1.25714452692993,0.463,TRUE
+"STLAM","log_preco","tau",1.13198616389749,0.146,TRUE
+"STLAM","log_preco","mu",3.40144629780217,0.463,TRUE
+"ML","rendimento","tau",0.0441111750476256,0.146,FALSE
+"ML","rendimento","mu",0.0653505089554998,0.463,FALSE
+"RNO","rendimento","tau",0.047096696750532,0.146,FALSE
+"RNO","rendimento","mu",0.133725341415098,0.463,FALSE
+"STLAM","rendimento","tau",0.0640950433232394,0.146,FALSE
+"STLAM","rendimento","mu",0.364663050659657,0.463,FALSE

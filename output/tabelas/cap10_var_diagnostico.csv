@@ -1,0 +1,7 @@
+"teste","estat","gl","p"
+"Portmanteau ajustado (10)",97.0336312222466,81,0.108109187638814
+"Breusch-Godfrey (5)",40.346698029219,45,0.66913954765671
+"Jarque-Bera multivariado",64676.576005603,6,0
+"Assimetria multivariada",1536.2098077129,3,0
+"Curtose multivariada",63140.3661978901,3,0
+"ARCH multivariado (5)",276.315510921946,180,0.00000511768074018537

@@ -1,0 +1,7 @@
+"serie","variavel","ADF","ADF_cv","ADF_rejeita","KPSS","KPSS_cv","KPSS_rejeita","PP","PP_rejeita","conclusao"
+"ML","log_preco",-2.7961665588694,-3.41,FALSE,0.360359758387291,0.146,TRUE,-2.79375412530986,FALSE,"Raiz unitária (confirmado)"
+"RNO","log_preco",-1.67207043217439,-3.41,FALSE,0.953649269905828,0.146,TRUE,-1.71139220437808,FALSE,"Raiz unitária (confirmado)"
+"STLAM","log_preco",-0.854159274774121,-3.41,FALSE,1.13198616389749,0.146,TRUE,-0.811797722101266,FALSE,"Raiz unitária (confirmado)"
+"ML","rendimento",-25.7553478936414,-2.86,TRUE,0.0653505089554998,0.463,FALSE,-35.8816289725185,TRUE,"Estacionária (confirmado)"
+"RNO","rendimento",-25.7016632689911,-2.86,TRUE,0.133725341415098,0.463,FALSE,-35.4872317218798,TRUE,"Estacionária (confirmado)"
+"STLAM","rendimento",-25.2286939503081,-2.86,TRUE,0.364663050659657,0.463,FALSE,-35.3020433911983,TRUE,"Estacionária (confirmado)"

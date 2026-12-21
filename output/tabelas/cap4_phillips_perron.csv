@@ -1,0 +1,13 @@
+"serie","variavel","modelo","Z_tau","cv_5pct","rejeita_H0_5pct"
+"ML","log_preco","trend",-2.79375412530986,-3.41576635131836,FALSE
+"ML","log_preco","constant",-2.53810428543279,-2.86424416503906,FALSE
+"RNO","log_preco","trend",-1.71139220437808,-3.41576635131836,FALSE
+"RNO","log_preco","constant",-1.85884815515256,-2.86424416503906,FALSE
+"STLAM","log_preco","trend",-0.811797722101266,-3.41576635131836,FALSE
+"STLAM","log_preco","constant",0.669137410657454,-2.86424416503906,FALSE
+"ML","rendimento","trend",-35.8764379632068,-3.41576883547973,TRUE
+"ML","rendimento","constant",-35.8816289725185,-2.86424584547031,TRUE
+"RNO","rendimento","trend",-35.4970226857321,-3.41576883547973,TRUE
+"RNO","rendimento","constant",-35.4872317218798,-2.86424584547031,TRUE
+"STLAM","rendimento","trend",-35.382239540713,-3.41576883547973,TRUE
+"STLAM","rendimento","constant",-35.3020433911983,-2.86424584547031,TRUE

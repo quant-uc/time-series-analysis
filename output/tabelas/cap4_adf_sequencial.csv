@@ -1,0 +1,7 @@
+"serie","variavel","passos","conclusao"
+"ML","log_preco","tau3 não rejeita → phi3 não rejeita → tau2 não rejeita → phi1 não rejeita → tau1 não rejeita","Raiz unitária (passeio aleatório sem drift)"
+"RNO","log_preco","tau3 não rejeita → phi3 não rejeita → tau2 não rejeita → phi1 não rejeita → tau1 não rejeita","Raiz unitária (passeio aleatório sem drift)"
+"STLAM","log_preco","tau3 não rejeita → phi3 não rejeita → tau2 não rejeita → phi1 não rejeita → tau1 não rejeita","Raiz unitária (passeio aleatório sem drift)"
+"ML","rendimento","tau3 rejeita → tendência p = 0.561","Estacionária (tendência não significativa)"
+"RNO","rendimento","tau3 rejeita → tendência p = 0.393","Estacionária (tendência não significativa)"
+"STLAM","rendimento","tau3 rejeita → tendência p = 0.115","Estacionária (tendência não significativa)"

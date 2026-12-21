@@ -1,0 +1,13 @@
+# R e RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+# Sistema
+.DS_Store
+# Objetos intermédios (recriados pelos scripts)
+data/processed/*.rds
+output/tabelas/*.rds
+# Relatório em Word e ficheiros temporários
+*.docx
+~$*

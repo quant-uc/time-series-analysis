@@ -1,0 +1,10 @@
+"modelo","codigo_optim","var_coef_valida"
+"ML_ARMA(0,0)",0,TRUE
+"ML_ARMA(3,3)",0,TRUE
+"ML_ARMA(1,0)",0,TRUE
+"RNO_ARMA(0,0)",0,TRUE
+"RNO_ARMA(2,2)",0,TRUE
+"RNO_ARMA(1,0)",0,TRUE
+"STLAM_ARMA(0,0)",0,TRUE
+"STLAM_ARMA(2,2)",0,TRUE
+"STLAM_ARMA(1,0)",0,TRUE
